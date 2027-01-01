@@ -59,6 +59,7 @@
 - [KestrelFPV](https://github.com/eleurent/KestrelFPV) - Unity3D FPV racing simulator with realistic aerodynamics and multiplayer support.
 - [RotorS](https://github.com/ethz-asl/rotors_simulator) - ETH Zurich MAV simulation framework for Gazebo.
 - [VisFly](https://github.com/SJTU-ViSYS-team/VisFly) - Efficient simulator for training vision-based quadrotor flight, built on Habitat-Sim with differentiable dynamics, a Gym-style API, and importable real-world scenes (SJTU).
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free browser-based 3D robotics simulator with 74 official MuJoCo Menagerie robots, 35 3D scenes, 41 tiered tasks, and closed-loop PID/LQR/MPC/ADRC controllers.
 
 ## Frameworks & Libraries
 
